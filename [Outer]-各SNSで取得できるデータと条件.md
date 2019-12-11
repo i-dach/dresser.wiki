@@ -7,7 +7,10 @@
 
 # 【対象】
 ## □ EC / 一般向け
-Facebook
+### Facebook
+ドキュメント: https://developers.facebook.com/docs/graph-api/
+外用
+
 Twitter
 instagram
 
