@@ -13,18 +13,21 @@
 > グラフAPIは、アプリでFacebookのソーシャルグラフにデータを取り込んだり、データを取り出したりするための主要な手段です。
 > FacebookのSDKや製品はすべて、何らかの形でグラフAPIとやり取りしており、
 > 他のAPIはグラフAPIの拡張版であるため、グラフAPIがどのように機能するのかを理解することはとても重要です。
-
+- アクセストークンを発行する必要はあり
 - 上限: Calls within one hour = 200 * Number of Users
   - For example, if your app has 100 Users, your app can make 20,000 calls per hour. However, your top ten most engaged Users could make 19,000 of those calls.
+- 取得できるデータ
+  - シェアのカウント数
+  - 投稿した写真、コメント、フィード、いいねは一通り取れる
+  - オブジェクトのコメントとか、フィードを感情分析かけたらより詳細な印象とかも分析できるかも
 
-
-Twitter
-instagram
+### Twitter
+### instagram
 
 ## □ エンジニア向け
-qiita
-github
-note
+### qiita
+### github
+### note
 
 # 【調査】
 ## □ ｘｘｘ
